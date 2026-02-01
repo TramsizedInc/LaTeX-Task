@@ -1,0 +1,281 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{cournot38}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f15732e075f78b361c3263d5bc2b5933}{%
+           family={Cournot},
+           familyi={C\bibinitperiod},
+           given={Antoine\bibnamedelima Augustin},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {L. Hachette}%
+      }
+      \strng{namehash}{f15732e075f78b361c3263d5bc2b5933}
+      \strng{fullhash}{f15732e075f78b361c3263d5bc2b5933}
+      \strng{fullhashraw}{f15732e075f78b361c3263d5bc2b5933}
+      \strng{bibnamehash}{f15732e075f78b361c3263d5bc2b5933}
+      \strng{authorbibnamehash}{f15732e075f78b361c3263d5bc2b5933}
+      \strng{authornamehash}{f15732e075f78b361c3263d5bc2b5933}
+      \strng{authorfullhash}{f15732e075f78b361c3263d5bc2b5933}
+      \strng{authorfullhashraw}{f15732e075f78b361c3263d5bc2b5933}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Researches sur les principes mathématiques de la théorie des richesses}
+      \field{year}{1838}
+    \endentry
+    \entry{hart92}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b6d6b3edc2e8deffb041fd294b480fc3}{%
+           family={Hart},
+           familyi={H\bibinitperiod},
+           given={Sergiu},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=ce41d29b53e8daac255833bf96834d18}{%
+           family={Aumann},
+           familyi={A\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod}}}%
+        {{hash=b6d6b3edc2e8deffb041fd294b480fc3}{%
+           family={Hart},
+           familyi={H\bibinitperiod},
+           given={Sergiu},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{b6d6b3edc2e8deffb041fd294b480fc3}
+      \strng{fullhash}{b6d6b3edc2e8deffb041fd294b480fc3}
+      \strng{fullhashraw}{b6d6b3edc2e8deffb041fd294b480fc3}
+      \strng{bibnamehash}{b6d6b3edc2e8deffb041fd294b480fc3}
+      \strng{authorbibnamehash}{b6d6b3edc2e8deffb041fd294b480fc3}
+      \strng{authornamehash}{b6d6b3edc2e8deffb041fd294b480fc3}
+      \strng{authorfullhash}{b6d6b3edc2e8deffb041fd294b480fc3}
+      \strng{authorfullhashraw}{b6d6b3edc2e8deffb041fd294b480fc3}
+      \strng{editorbibnamehash}{ad30fb61bba89ae64ca5fa6dd1261aee}
+      \strng{editornamehash}{ad30fb61bba89ae64ca5fa6dd1261aee}
+      \strng{editorfullhash}{ad30fb61bba89ae64ca5fa6dd1261aee}
+      \strng{editorfullhashraw}{ad30fb61bba89ae64ca5fa6dd1261aee}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Handbook of Game Theory with Economic Applications}
+      \field{title}{Games in extensive and strategic forms}
+      \field{year}{1992}
+    \endentry
+    \entry{karimi03}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=dce55b0e1c439a6c5dc1ed492ea19034}{%
+           family={Karimi},
+           familyi={K\bibinitperiod},
+           given={Simin},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Blackwell Publishing Ltd.}%
+      }
+      \strng{namehash}{dce55b0e1c439a6c5dc1ed492ea19034}
+      \strng{fullhash}{dce55b0e1c439a6c5dc1ed492ea19034}
+      \strng{fullhashraw}{dce55b0e1c439a6c5dc1ed492ea19034}
+      \strng{bibnamehash}{dce55b0e1c439a6c5dc1ed492ea19034}
+      \strng{authorbibnamehash}{dce55b0e1c439a6c5dc1ed492ea19034}
+      \strng{authornamehash}{dce55b0e1c439a6c5dc1ed492ea19034}
+      \strng{authorfullhash}{dce55b0e1c439a6c5dc1ed492ea19034}
+      \strng{authorfullhashraw}{dce55b0e1c439a6c5dc1ed492ea19034}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Word Order and Scrambling}
+      \field{year}{2003}
+    \endentry
+    \entry{langacker87}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fbba8360ae71cc3ecd26d1ff8ab85f08}{%
+           family={Langacker},
+           familyi={L\bibinitperiod},
+           given={Ronald\bibnamedelima W.},
+           giveni={R\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Stanford University Press}%
+      }
+      \strng{namehash}{fbba8360ae71cc3ecd26d1ff8ab85f08}
+      \strng{fullhash}{fbba8360ae71cc3ecd26d1ff8ab85f08}
+      \strng{fullhashraw}{fbba8360ae71cc3ecd26d1ff8ab85f08}
+      \strng{bibnamehash}{fbba8360ae71cc3ecd26d1ff8ab85f08}
+      \strng{authorbibnamehash}{fbba8360ae71cc3ecd26d1ff8ab85f08}
+      \strng{authornamehash}{fbba8360ae71cc3ecd26d1ff8ab85f08}
+      \strng{authorfullhash}{fbba8360ae71cc3ecd26d1ff8ab85f08}
+      \strng{authorfullhashraw}{fbba8360ae71cc3ecd26d1ff8ab85f08}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Foundations of Cognitive Grammar}
+      \field{year}{1987}
+    \endentry
+    \entry{nash50}{thesis}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=eac0a17693a5ed01cedde2a0207ed516}{%
+           family={Nash},
+           familyi={N\bibinitperiod},
+           given={John\bibnamedelima Forbes},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Princeton}%
+      }
+      \strng{namehash}{eac0a17693a5ed01cedde2a0207ed516}
+      \strng{fullhash}{eac0a17693a5ed01cedde2a0207ed516}
+      \strng{fullhashraw}{eac0a17693a5ed01cedde2a0207ed516}
+      \strng{bibnamehash}{eac0a17693a5ed01cedde2a0207ed516}
+      \strng{authorbibnamehash}{eac0a17693a5ed01cedde2a0207ed516}
+      \strng{authornamehash}{eac0a17693a5ed01cedde2a0207ed516}
+      \strng{authorfullhash}{eac0a17693a5ed01cedde2a0207ed516}
+      \strng{authorfullhashraw}{eac0a17693a5ed01cedde2a0207ed516}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Non-Cooperative Games}
+      \field{type}{phdthesis}
+      \field{year}{1950}
+    \endentry
+    \entry{pafel04}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=11e8dd4b29896388fdfcac417796b614}{%
+           family={Pafel},
+           familyi={P\bibinitperiod},
+           given={Jürgen},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {John Benjamins Publishing Company}%
+      }
+      \strng{namehash}{11e8dd4b29896388fdfcac417796b614}
+      \strng{fullhash}{11e8dd4b29896388fdfcac417796b614}
+      \strng{fullhashraw}{11e8dd4b29896388fdfcac417796b614}
+      \strng{bibnamehash}{11e8dd4b29896388fdfcac417796b614}
+      \strng{authorbibnamehash}{11e8dd4b29896388fdfcac417796b614}
+      \strng{authornamehash}{11e8dd4b29896388fdfcac417796b614}
+      \strng{authorfullhash}{11e8dd4b29896388fdfcac417796b614}
+      \strng{authorfullhashraw}{11e8dd4b29896388fdfcac417796b614}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Quantifier Scope in German}
+      \field{year}{2004}
+    \endentry
+    \entry{schelling60}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=437acf28afb8c05b38d6de93b43ff96f}{%
+           family={Schelling},
+           familyi={S\bibinitperiod},
+           given={Thomas\bibnamedelima C.},
+           giveni={T\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Harvard University Press}%
+      }
+      \strng{namehash}{437acf28afb8c05b38d6de93b43ff96f}
+      \strng{fullhash}{437acf28afb8c05b38d6de93b43ff96f}
+      \strng{fullhashraw}{437acf28afb8c05b38d6de93b43ff96f}
+      \strng{bibnamehash}{437acf28afb8c05b38d6de93b43ff96f}
+      \strng{authorbibnamehash}{437acf28afb8c05b38d6de93b43ff96f}
+      \strng{authornamehash}{437acf28afb8c05b38d6de93b43ff96f}
+      \strng{authorfullhash}{437acf28afb8c05b38d6de93b43ff96f}
+      \strng{authorfullhashraw}{437acf28afb8c05b38d6de93b43ff96f}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The strategy of conflict}
+      \field{year}{1960}
+    \endentry
+    \entry{neumann44}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5df83b1766fc20a18dc734f278672b6c}{%
+           family={{v}on\bibnamedelima Neumann},
+           familyi={v\bibinitperiod\bibinitdelim N\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a5e5068a8192ce97865c96f1dc9be3b}{%
+           family={Morgenstern},
+           familyi={M\bibinitperiod},
+           given={Oskar},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Princeton University Press}%
+      }
+      \strng{namehash}{f9002da871109c216fc6bb30ce94b6d9}
+      \strng{fullhash}{f9002da871109c216fc6bb30ce94b6d9}
+      \strng{fullhashraw}{f9002da871109c216fc6bb30ce94b6d9}
+      \strng{bibnamehash}{f9002da871109c216fc6bb30ce94b6d9}
+      \strng{authorbibnamehash}{f9002da871109c216fc6bb30ce94b6d9}
+      \strng{authornamehash}{f9002da871109c216fc6bb30ce94b6d9}
+      \strng{authorfullhash}{f9002da871109c216fc6bb30ce94b6d9}
+      \strng{authorfullhashraw}{f9002da871109c216fc6bb30ce94b6d9}
+      \field{sortinit}{v}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Theory of Games and Economic Behavior}
+      \field{year}{1944}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
